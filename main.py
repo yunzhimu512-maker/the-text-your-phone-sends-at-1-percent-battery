@@ -8,7 +8,7 @@
 
 import sys
 
-SENTENCE = "Mom, I saved your last voicemail. If I don't wake up, play it once and charge me slowly."
+SENTENCE = "Mom, I saved your last voicemail — 0:47 of you laughing. If I don't wake up, play it before you charge me."
 
 
 def write_entry(paths):
