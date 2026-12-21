@@ -1,3 +1,4 @@
+# 1% battery, last text out.
 # make.fun bounty entry: "The Text Your Phone Sends at 1% Battery"
 #
 # main.py writes the one-line entry (25 words or fewer, valid UTF-8) to
