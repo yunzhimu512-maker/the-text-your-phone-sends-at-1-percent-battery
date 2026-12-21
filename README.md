@@ -4,7 +4,7 @@ make.fun bounty entry: "The Text Your Phone Sends at 1% Battery"
 
 The entry line (25 words or fewer):
 
-> Mom, I saved your last voicemail. If I don't wake up, play it once and charge me slowly.
+> Mom, I saved your last voicemail — 0:47 of you laughing. If I don't wake up, play it before you charge me.
 
 Running `main.py` writes that line to `/output/entry.txt` and `/output/output.txt` (both identical, valid UTF-8), falling back to `./entry.txt` and `./output.txt` next to the script when `/output` is not writable. The program always exits 0, as the kit gate requires.
 
